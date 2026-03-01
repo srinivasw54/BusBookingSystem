@@ -1,0 +1,40 @@
+@charset "UTF-8";
+body{
+	background-color:lightblue;
+}
+div{
+	width:450px;
+	height:400px;
+	background-color:gray;
+	margin-top:150px;
+	border-radius:10px 20px 10px 20px;
+}
+input{
+	margin-top:50px;
+	text-align:center;
+	font-family:algerian;
+	padding:25px;
+	border-top:none;
+	background-color:silver;
+	border-radius:10px 20px 10px 20px;
+	outline: none;
+}
+#a{
+	border-radius:35%;
+	background-color:black;
+	color:red;
+	border-left-color:red;
+	border-bottom-color:green;
+	margin-right:110px;
+	box-shadow:4px 4px 8px yellow;
+}
+#b{
+	border-radius:39%;
+	margin-right:20px;
+	color:red;
+	border-left-color:green;
+	border-bottom-color:red;
+	background-color:black;
+	box-shadow:4px 4px 8px yellow;
+	
+}
